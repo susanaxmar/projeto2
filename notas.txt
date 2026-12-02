@@ -1,2 +1,4 @@
 Linha 1
-Linha 2-Branch Funcionalide1
+Linha 2 - Branch Funcionalidade1
+Linha 3 - Branch Funcionalidade2
+#Conflito corrigido manualmente
