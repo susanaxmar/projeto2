@@ -1,4 +1,4 @@
 Linha 1
 Linha 2 - Branch Funcionalidade1
 Linha 3 - Branch Funcionalidade2
-#Conflito corrigido manualmente
+#Conflito corrigido manualmenteNova alteração na branch novabranch
